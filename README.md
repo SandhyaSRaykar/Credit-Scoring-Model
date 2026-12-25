@@ -84,14 +84,12 @@ python credit_scoring.py
 
 ## 👨‍💻 Author
 
-**Sandhya S**
+**Swamy V C**
 
 Information Science and Engineering Student
 
--LinkedIn: https://linkedin.com/in/sandhya-s-606723376
--GitHub: https://github.com/SandhyaSRaykar
--Email: sandhyasraykar@gmail.com
-
+- GitHub: https://github.com/SandhyaSRaykar
+- LinkedIn: https://www.linkedin.com/in/sandhya-s-606723376/
 
 ---
 
